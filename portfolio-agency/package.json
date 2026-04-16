@@ -1,0 +1,17 @@
+{
+  "name": "bydesign-agency-portfolio",
+  "version": "1.0.0",
+  "description": "Premium Landing Page Portfolio",
+  "main": "index.html",
+  "scripts": {
+    "dev": "vite --open",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": ["portfolio", "gsap", "agency"],
+  "author": "Bydesign",
+  "license": "ISC",
+  "devDependencies": {
+    "vite": "^5.2.0"
+  }
+}
